@@ -1,0 +1,6 @@
+com/mycompany/gymmembertracker/Member.class
+com/mycompany/gymmembertracker/PremiumMember.class
+com/mycompany/gymmembertracker/GymMemberTracker.class
+com/mycompany/gymmembertracker/StandardMember.class
+com/mycompany/gymmembertracker/ReportPrinter.class
+com/mycompany/gymmembertracker/MemberManager.class
